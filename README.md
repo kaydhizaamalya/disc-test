@@ -8,5 +8,3 @@ berbasis web. Dibuat dengan HTML, CSS, dan JavaScript.
 2. Jawab semua pertanyaan
 3. Lihat hasil kepribadianmu
 
-## Demo
-https://kaydhizaamalya.github.io/disc-test/
